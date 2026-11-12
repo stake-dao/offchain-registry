@@ -3584,6 +3584,18 @@
               "url": "https://etherscan.io/address/0x1897A8997241C1cD4bD0698647e4EB7213535c24"
             },
             {
+              "name": "CURATOR_SAFE",
+              "address": "0xc80556C2054A3efF93096C35fa769aC8A557f9cE",
+              "category": "lending",
+              "url": "https://etherscan.io/address/0xc80556C2054A3efF93096C35fa769aC8A557f9cE"
+            },
+            {
+              "name": "ALLOCATOR",
+              "address": "0x9dad78Ca66B64aD998E6E8a50a007BB5103095e6",
+              "category": "lending",
+              "url": "https://etherscan.io/address/0x9dad78Ca66B64aD998E6E8a50a007BB5103095e6"
+            },
+            {
               "name": "LEGACY_STAKEDAO_VAULT_USDC_V1",
               "address": "0x13AA4f80AD5F06cE4f1A3a3cA58C37059F0EE4c5",
               "category": "lending",
@@ -3702,6 +3714,12 @@
               "address": "0xCE13e39534082FCF8f13F6D84e6D95414D14271e",
               "category": "lending",
               "url": "https://etherscan.io/address/0xCE13e39534082FCF8f13F6D84e6D95414D14271e"
+            },
+            {
+              "name": "STAKEDAO_VAULT_FRXUSD_FRAX_ECOSYSTEM",
+              "address": "0x038d362028f89bcea7F598afb8d6Ff44b0a16708",
+              "category": "lending",
+              "url": "https://etherscan.io/address/0x038d362028f89bcea7F598afb8d6Ff44b0a16708"
             },
             {
               "name": "LEGACY_MARKET_FRXUSDCRVUSD_FRXUSD_945_ORACLE",
@@ -4994,6 +5012,6 @@
       }
     }
   },
-  "lastUpdated": "2026-10-23T16:09:21.256Z",
-  "totalContracts": 730
+  "lastUpdated": "2026-11-12T17:27:46.002Z",
+  "totalContracts": 733
 }
