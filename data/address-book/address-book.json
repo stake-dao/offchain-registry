@@ -4082,6 +4082,66 @@
               "url": "https://app.morpho.org/ethereum/market/0xeb94eb6befbca98a0a1268e96f9690db0fd2a8b43d41a54fbd2e0304cd1aaa56"
             },
             {
+              "name": "MARKET_FRXUSDUSG_FRXUSD_86_POOL",
+              "address": "0xEfc056790bb19702b2164ec6Ea6bA3AE01d81195",
+              "category": "lending",
+              "url": "https://etherscan.io/address/0xEfc056790bb19702b2164ec6Ea6bA3AE01d81195"
+            },
+            {
+              "name": "MARKET_FRXUSDUSG_FRXUSD_86_REWARD_VAULT",
+              "address": "0x247E3D3A476a537E740E90a04BC5327663a303e2",
+              "category": "lending",
+              "url": "https://etherscan.io/address/0x247E3D3A476a537E740E90a04BC5327663a303e2"
+            },
+            {
+              "name": "MARKET_FRXUSDUSG_FRXUSD_86_ORACLE",
+              "address": "0x63ea2d4272c6cEEd87080407Ac11a9E6ba3480B7",
+              "category": "lending",
+              "url": "https://etherscan.io/address/0x63ea2d4272c6cEEd87080407Ac11a9E6ba3480B7"
+            },
+            {
+              "name": "MARKET_FRXUSDUSG_FRXUSD_86_COLLATERAL",
+              "address": "0xC298eCa903AeFC64c25632B7c42F26Dd83022b51",
+              "category": "lending",
+              "url": "https://etherscan.io/address/0xC298eCa903AeFC64c25632B7c42F26Dd83022b51"
+            },
+            {
+              "name": "MARKET_FRXUSDUSG_FRXUSD_86_ID",
+              "address": "0x532ca273e93bb52e0a50d8565dada7ec52c9fc44278405891240fddec75116c1",
+              "category": "lending",
+              "url": "https://app.morpho.org/ethereum/market/0x532ca273e93bb52e0a50d8565dada7ec52c9fc44278405891240fddec75116c1"
+            },
+            {
+              "name": "MARKET_FRXUSDDUSD_FRXUSD_86_POOL",
+              "address": "0x104d6a1b97A6CEf88D905d7b865A378d90be932A",
+              "category": "lending",
+              "url": "https://etherscan.io/address/0x104d6a1b97A6CEf88D905d7b865A378d90be932A"
+            },
+            {
+              "name": "MARKET_FRXUSDDUSD_FRXUSD_86_REWARD_VAULT",
+              "address": "0x6ea128D83bc4223A0d1e6E475CEE85998AcB6337",
+              "category": "lending",
+              "url": "https://etherscan.io/address/0x6ea128D83bc4223A0d1e6E475CEE85998AcB6337"
+            },
+            {
+              "name": "MARKET_FRXUSDDUSD_FRXUSD_86_ORACLE",
+              "address": "0x169D638391ac1f902f1b69721E26d548630D2B81",
+              "category": "lending",
+              "url": "https://etherscan.io/address/0x169D638391ac1f902f1b69721E26d548630D2B81"
+            },
+            {
+              "name": "MARKET_FRXUSDDUSD_FRXUSD_86_COLLATERAL",
+              "address": "0x8bA290Ee3B68061f9406704855039554D54b0Ebf",
+              "category": "lending",
+              "url": "https://etherscan.io/address/0x8bA290Ee3B68061f9406704855039554D54b0Ebf"
+            },
+            {
+              "name": "MARKET_FRXUSDDUSD_FRXUSD_86_ID",
+              "address": "0x0df98dd82b96456bea1a17cda71a720a73c7dd41f3a79d52fb57b2c77dac43f0",
+              "category": "lending",
+              "url": "https://app.morpho.org/ethereum/market/0x0df98dd82b96456bea1a17cda71a720a73c7dd41f3a79d52fb57b2c77dac43f0"
+            },
+            {
               "name": "PUBLIC_FACTORY_MONOLITHIC",
               "address": "0xf863337EE1a65Ec8c95392c8Aaa8eDEd86b7B80f",
               "category": "lending",
@@ -5012,6 +5072,6 @@
       }
     }
   },
-  "lastUpdated": "2026-11-12T17:27:46.002Z",
-  "totalContracts": 733
+  "lastUpdated": "2026-11-20T09:11:24.561Z",
+  "totalContracts": 743
 }
