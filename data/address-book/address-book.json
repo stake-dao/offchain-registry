@@ -4142,6 +4142,36 @@
               "url": "https://app.morpho.org/ethereum/market/0x0df98dd82b96456bea1a17cda71a720a73c7dd41f3a79d52fb57b2c77dac43f0"
             },
             {
+              "name": "MARKET_PYUSDCRVUSD_FRXUSD_915_POOL",
+              "address": "0x625E92624Bc2D88619ACCc1788365A69767f6200",
+              "category": "lending",
+              "url": "https://etherscan.io/address/0x625E92624Bc2D88619ACCc1788365A69767f6200"
+            },
+            {
+              "name": "MARKET_PYUSDCRVUSD_FRXUSD_915_REWARD_VAULT",
+              "address": "0x0F67C05A034fEC0183ad74d3be42c8Ba27F6c4c4",
+              "category": "lending",
+              "url": "https://etherscan.io/address/0x0F67C05A034fEC0183ad74d3be42c8Ba27F6c4c4"
+            },
+            {
+              "name": "MARKET_PYUSDCRVUSD_FRXUSD_915_ORACLE",
+              "address": "0x11D819437c632381Ee2Cfec56c8972dc621C4db3",
+              "category": "lending",
+              "url": "https://etherscan.io/address/0x11D819437c632381Ee2Cfec56c8972dc621C4db3"
+            },
+            {
+              "name": "MARKET_PYUSDCRVUSD_FRXUSD_915_COLLATERAL",
+              "address": "0x980C1f6F47493FE4B75E97fE80Fe71B610fA0f32",
+              "category": "lending",
+              "url": "https://etherscan.io/address/0x980C1f6F47493FE4B75E97fE80Fe71B610fA0f32"
+            },
+            {
+              "name": "MARKET_PYUSDCRVUSD_FRXUSD_915_ID",
+              "address": "0x0c5909ec92c826e392413a88a271902194d12836c1231fec1e5a24b79d8142a2",
+              "category": "lending",
+              "url": "https://app.morpho.org/ethereum/market/0x0c5909ec92c826e392413a88a271902194d12836c1231fec1e5a24b79d8142a2"
+            },
+            {
               "name": "PUBLIC_FACTORY_MONOLITHIC",
               "address": "0xf863337EE1a65Ec8c95392c8Aaa8eDEd86b7B80f",
               "category": "lending",
@@ -5072,6 +5102,6 @@
       }
     }
   },
-  "lastUpdated": "2026-11-20T09:11:24.561Z",
-  "totalContracts": 743
+  "lastUpdated": "2026-12-04T14:51:04.874Z",
+  "totalContracts": 748
 }
