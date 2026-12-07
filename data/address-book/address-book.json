@@ -1051,6 +1051,12 @@
               "url": "https://etherscan.io/address/0x478bBC744811eE8310B461514BDc29D03739084D"
             },
             {
+              "name": "TRICRYPTO_USDC",
+              "address": "0x7F86Bf177Dd4F3494b841a37e810A34dD56c829B",
+              "category": "protocol",
+              "url": "https://etherscan.io/address/0x7F86Bf177Dd4F3494b841a37e810A34dD56c829B"
+            },
+            {
               "name": "FEE_DISTRIBUTOR",
               "address": "0xD16d5eC345Dd86Fb63C6a9C43c517210F1027914",
               "category": "protocol",
@@ -3033,6 +3039,12 @@
               "url": "https://arbiscan.io/address/0x2468Fd5868dA9219b50c8d57bB4edba4097Bd20A"
             },
             {
+              "name": "KMS_GAS_REFILL",
+              "address": "0x85f8bb482985BE3C1673888888fEFd94d04E326f",
+              "category": "core",
+              "url": "https://arbiscan.io/address/0x85f8bb482985BE3C1673888888fEFd94d04E326f"
+            },
+            {
               "name": "SDCRV_BOUNTY_MERKLE",
               "address": "0x32dA29D7F3aD8cF157C6427CecFD3f0665042A37",
               "category": "core",
@@ -3067,6 +3079,12 @@
               "address": "0x68654D460fDF3231B49B25817cBBD72d8d291Fcf",
               "category": "votemarket",
               "url": "https://arbiscan.io/address/0x68654D460fDF3231B49B25817cBBD72d8d291Fcf"
+            },
+            {
+              "name": "FEE_RECIPIENT",
+              "address": "0x175E94Ad5029e62Ef876d94eB15F822c8027E4c0",
+              "category": "votemarket",
+              "url": "https://arbiscan.io/address/0x175E94Ad5029e62Ef876d94eB15F822c8027E4c0"
             },
             {
               "name": "ENSO_ROUTER",
@@ -3338,6 +3356,12 @@
               "url": "https://etherscan.io/address/0x9EBBb3d59d53D6aD3FA5464f36c2E84aBb7cf5c1"
             },
             {
+              "name": "TREASURY_FEE_RECIPIENT",
+              "address": "0x9EBBb3d59d53D6aD3FA5464f36c2E84aBb7cf5c1",
+              "category": "core",
+              "url": "https://etherscan.io/address/0x9EBBb3d59d53D6aD3FA5464f36c2E84aBb7cf5c1"
+            },
+            {
               "name": "VESDT_FEES_RECIPIENT",
               "address": "0x1fE537BD59A221854a53a5B7a81585B572787fce",
               "category": "core",
@@ -3534,6 +3558,12 @@
               "address": "0x2468Fd5868dA9219b50c8d57bB4edba4097Bd20A",
               "category": "core",
               "url": "https://etherscan.io/address/0x2468Fd5868dA9219b50c8d57bB4edba4097Bd20A"
+            },
+            {
+              "name": "KMS_GAS_REFILL",
+              "address": "0x85f8bb482985BE3C1673888888fEFd94d04E326f",
+              "category": "core",
+              "url": "https://etherscan.io/address/0x85f8bb482985BE3C1673888888fEFd94d04E326f"
             },
             {
               "name": "STAKEDAO_ROUTER",
@@ -5102,6 +5132,6 @@
       }
     }
   },
-  "lastUpdated": "2026-12-04T14:51:04.874Z",
-  "totalContracts": 748
+  "lastUpdated": "2026-12-07T17:08:16.558Z",
+  "totalContracts": 753
 }
