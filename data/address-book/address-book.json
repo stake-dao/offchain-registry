@@ -3033,18 +3033,6 @@
               "url": "https://arbiscan.io/address/0x067e4F59F6Bd026897D771Fa430CA261d7C35205"
             },
             {
-              "name": "ALLMIGHT_FEE_BRIDGE",
-              "address": "0xaDD6C7705f43D5F3db0606c8C5527661c29f26e1",
-              "category": "core",
-              "url": "https://arbiscan.io/address/0xaDD6C7705f43D5F3db0606c8C5527661c29f26e1"
-            },
-            {
-              "name": "ALLMIGHT_REWARD_BRIDGE",
-              "address": "0x42Dda127d719839eb79D37e6AD4336Db0dEeD7aA",
-              "category": "core",
-              "url": "https://arbiscan.io/address/0x42Dda127d719839eb79D37e6AD4336Db0dEeD7aA"
-            },
-            {
               "name": "ALLMIGHT_INCENTIVE_BRIDGE_V1",
               "address": "0xeAd3933B2362fFeb3014663b1F43e93978B35065",
               "category": "core",
@@ -3171,18 +3159,6 @@
               "address": "0xCE1d84E654DB546e3EdFf1481bA3d4c9394ba1C5",
               "category": "core",
               "url": "https://basescan.org/address/0xCE1d84E654DB546e3EdFf1481bA3d4c9394ba1C5"
-            },
-            {
-              "name": "ALLMIGHT_INCENTIVE_BRIDGE_V1",
-              "address": "0xeAd3933B2362fFeb3014663b1F43e93978B35065",
-              "category": "core",
-              "url": "https://basescan.org/address/0xeAd3933B2362fFeb3014663b1F43e93978B35065"
-            },
-            {
-              "name": "ALLMIGHT_INCENTIVE_BRIDGE_V2",
-              "address": "0x84e384d8dE8A04Fd8Aeaa43D38321b5fD41Ccbda",
-              "category": "core",
-              "url": "https://basescan.org/address/0x84e384d8dE8A04Fd8Aeaa43D38321b5fD41Ccbda"
             },
             {
               "name": "CLAIM_SNAPSHOT_CHECK",
@@ -3606,12 +3582,6 @@
               "address": "0xbD77B1D524AaDd4399fE2959fD89275a7bcdaCD9",
               "category": "core",
               "url": "https://etherscan.io/address/0xbD77B1D524AaDd4399fE2959fD89275a7bcdaCD9"
-            },
-            {
-              "name": "ALLMIGHT_OTC_CURVE_SOURCE",
-              "address": "0x8B746CBe56dCf4589A6F71e8D421Dc806654D7F0",
-              "category": "core",
-              "url": "https://etherscan.io/address/0x8B746CBe56dCf4589A6F71e8D421Dc806654D7F0"
             },
             {
               "name": "ALLMIGHT_WEIROLL_MATH",
@@ -5210,6 +5180,6 @@
       }
     }
   },
-  "lastUpdated": "2026-12-07T17:27:28.953Z",
-  "totalContracts": 766
+  "lastUpdated": "2026-12-07T17:49:57.880Z",
+  "totalContracts": 761
 }
